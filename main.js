@@ -131,29 +131,20 @@ let arrItems = [
 
 function renderListItem(isLong) {
   conteinerWrapList.textContent = "";
- 
-if(isLong){
+
+  if (isLong) {
     conteinerWrapList.classList.add("wrapperListInline");
     conteinerWrapList.classList.remove("wrapperListBlock");
-}
-else{
-conteinerWrapList.classList.remove("wrapperListInline");
+  } else {
+    conteinerWrapList.classList.remove("wrapperListInline");
     conteinerWrapList.classList.add("wrapperListBlock");
-}
+  }
 
-    
-
-
-
-//   isLong
-//     ? conteinerWrapList.classList.toggle("wrapperListInline")
-//     : conteinerWrapList.classList.toggle("wrapperListBlock");
   arrItems.forEach((item) => {
     let wrapItem = document.createElement("div");
     isLong
       ? wrapItem.classList.toggle("inlineItem")
       : wrapItem.classList.toggle("blockItem");
-    // wrapItem.classList.add("inlineItem");
 
     let imgItem = document.createElement("img");
     imgItem.src = item.img;
@@ -180,7 +171,7 @@ conteinerWrapList.classList.remove("wrapperListInline");
     let wrapSocialTimeLike = document.createElement("div");
     wrapSocialTimeLike.classList.add("social_inline_icon");
     let infoTimeLike = document.createElement("img");
-    infoTimeLike.src = "/img/like.png";
+    infoTimeLike.src = "./img/like.png";
     let infoTimeLikeNum = document.createElement("div");
     infoTimeLikeNum.textContent = item.time_likes;
     wrapSocialTimeLike.append(infoTimeLike, infoTimeLikeNum);
@@ -188,7 +179,7 @@ conteinerWrapList.classList.remove("wrapperListInline");
     let wrapSocialTimeComments = document.createElement("div");
     wrapSocialTimeComments.classList.add("social_inline_icon");
     let infoTimeComments = document.createElement("img");
-    infoTimeComments.src = "/img/comment.png";
+    infoTimeComments.src = "./img/comment.png";
     let infoTimeCommentsNum = document.createElement("div");
     infoTimeCommentsNum.textContent = item.time_comments;
     wrapSocialTimeComments.append(infoTimeComments, infoTimeCommentsNum);
